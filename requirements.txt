@@ -1,0 +1,12 @@
+langgraph
+langchain-core
+langchain-groq
+google-genai
+tavily-python
+python-dotenv
+pydantic
+requests
+streamlit>=1.50
+pandas
+pytest
+pillow
