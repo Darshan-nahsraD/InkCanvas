@@ -10,7 +10,7 @@
 ![Gemini](https://img.shields.io/badge/Gemini-6254DB?logo=googlegemini&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?logoColor=white)
 
-[Try a brief](#try-a-brief) · [Inside the graph](#inside-the-graph) · [Run locally](#run-locally)
+[**Launch QuillFlux ↗**](https://quillflux.streamlit.app/) · [Try a brief](#try-a-brief) · [Inside the graph](#inside-the-graph) · [Run locally](#run-locally)
 
 </div>
 
