@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🪶 QuillFlux
+# 🪶 InkCanvas
 
-### Follow a claim from the first search to the final footnote.
+### Turn any topic into an illustrated blog with AI-generated visuals.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-153B3B?logo=langchain&logoColor=white)
@@ -10,18 +10,18 @@
 ![Gemini](https://img.shields.io/badge/Gemini-6254DB?logo=googlegemini&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?logoColor=white)
 
-[**Launch QuillFlux ↗**](https://quillflux.streamlit.app/) · [Try a brief](#try-a-brief) · [Inside the graph](#inside-the-graph) · [Run locally](#run-locally)
+[**Launch InkCanvas ↗**](https://quillflux.streamlit.app/) · [Try a brief](#try-a-brief) · [Inside the graph](#inside-the-graph) · [Run locally](#run-locally)
 
 </div>
 
-QuillFlux turns a technical question into an illustrated Markdown draft. Open **Plan** to inspect the outline, **Evidence** to follow the source links, or **Preview** to read the article before you export it.
+InkCanvas researches your topic, writes a source-backed article, and creates original illustrations with Gemini. You can also retrieve openly licensed web images or write a text-only article. Open **Plan** to inspect the outline, **Evidence** to follow the source links, or **Preview** to read the article before you export it.
 
 ## Try a brief
 
 > Explain why a convolutional neural network can recognize the same edge in different parts of a photo. Walk through a tiny numerical example, illustrate the filter, and cite the original research.
 
 1. Enter your [Tavily key](https://app.tavily.com/) and a [Gemini](https://aistudio.google.com/apikey) or [Groq](https://console.groq.com/keys) key. With both supplied, Gemini goes first and Groq handles fallback. **Test API keys** sends small live requests.
-2. Paste the brief, choose an as-of date and pick web images, Gemini generation or text only.
+2. Paste the brief, choose an as-of date and choose Gemini image generation, openly licensed web images or text only.
 3. Select **Generate blog**. Review the references and any flagged claims, then download Markdown or a ZIP with the article’s local images.
 
 ## Inside the graph
@@ -42,7 +42,7 @@ flowchart LR
     style I fill:#be123c,color:#fff
 ```
 
-| When something goes wrong | What QuillFlux does |
+| When something goes wrong | What InkCanvas does |
 | --- | --- |
 | A model invents a reference | Checks citations against collected evidence and flags gaps for review. |
 | A provider hits a limit | Uses bounded retries and the alternate provider when configured. |
@@ -52,8 +52,8 @@ flowchart LR
 ## Run locally
 
 ```bash
-git clone https://github.com/Darshan-nahsraD/QuillFlux.git
-cd QuillFlux
+git clone https://github.com/Darshan-nahsraD/InkCanvas.git
+cd InkCanvas
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt

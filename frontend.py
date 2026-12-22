@@ -129,8 +129,8 @@ def blog_title(path: Path) -> str:
     return next((line[2:] for line in text.splitlines() if line.startswith("# ")), path.stem)
 
 
-st.set_page_config(page_title="QuillFlux · AI Blog Studio", layout="wide")
-st.title("QuillFlux · AI Blog Studio")
+st.set_page_config(page_title="InkCanvas · AI Blog & Image Studio", layout="wide")
+st.title("InkCanvas · AI Blog & Image Studio")
 st.session_state.setdefault("logs", [])
 st.session_state.setdefault("out", {})
 
